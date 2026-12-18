@@ -1,0 +1,17 @@
+{
+  "name": "agr-carbon-credit-project-feasibility",
+  "displayName": "Đánh giá khả thi dự án tạo tín chỉ carbon nông lâm nghiệp",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-carbon-credit-project-feasibility",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Đánh giá khả thi dự án tạo tín chỉ carbon nông lâm nghiệp - sàng lọc tính khả thi của dự án tạo tín chỉ carbon trong nông lâm nghiệp | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-carbon-credit-project-feasibility cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-carbon-credit-project-feasibility"
+  ]
+}
